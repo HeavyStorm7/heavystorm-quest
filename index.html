@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HeavyStorm's Checklist</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="dashboard">
+
+    <header>
+      <p class="eyebrow">PERSONAL OPERATIONS CENTER</p>
+      <h1>Heavystorm's Checklist App</h1>
+      <p>Every mission starts with a checklist.</p>
+    </header>
+
+ <nav id="listTabs" aria-label="Checklist departments"></nav>
+
+<form id="listForm">
+  <input
+    type="text"
+    id="listInput"
+    placeholder="New department name..."
+    autocomplete="off"
+    maxlength="40"
+    required
+  >
+  <button type="submit">+ New Department</button>
+</form>
+
+
+    <section class="checklist">
+      <div class="list-heading">
+
+<h2 id="listTitle">Today's To-Do</h2>
+
+        <span id="progressText">0% Complete</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progressBar"></div>
+      </div>
+
+<div id="taskList"></div>
+
+<form id="taskForm">
+  <input
+    type="text"
+    id="taskInput"
+    placeholder="Enter a new task..."
+    autocomplete="off"
+    required
+  >
+  <button type="submit">+ Add Task</button>
+</form>
+
+      <div id="completionMessage">
+        <span class="completionIcon">✓</span>
+        <span>Ruby says: All systems green! Mission accomplished!</span>
+      </div>
+
+    </section>
+    
+<!-- MISSION 001-I — BACKUP VAULT -->
+<section class="backup-vault">
+
+  <div class="vault-heading">
+    <h2>Headquarters Backup Vault</h2>
+    <p>Keep a backup of your departments and tasks.</p>
+  </div>
+
+  <div class="vault-actions">
+    <button id="exportBackup" type="button">
+      ↓ Export Backup
+    </button>
+
+    <button id="importBackup" type="button">
+      ↑ Import Backup
+    </button>
+  </div>
+
+  <input
+    type="file"
+    id="backupFile"
+    accept=".json,application/json"
+    hidden
+  >
+
+</section>
+
+  </main>
+
+</body>
+</html>
