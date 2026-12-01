@@ -32,7 +32,6 @@ const defaultLists = {
     name: "Bills & Payments",
     tasks: [
       { text: "Vehicle Loan", done: false },
-      { text: "Student Loan", done: false },
       { text: "Personal Loan", done: false },
       { text: "Netflix", done: false }
     ]
